@@ -1,0 +1,13 @@
+﻿.vscode/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+temp_review.html
+
+# Competition datasets
+train.csv
+test.csv
+sample_submission.csv
+input/
+data/
